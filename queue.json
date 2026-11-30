@@ -1878,6 +1878,32 @@
  },
  {
   "order": 125,
+  "id": "U03",
+  "image": "aftergrow_pin_U03_thin-hair-in-the-sun-hat-first_v1.png",
+  "board": "Hairstyles for thin hair",
+  "board_id": "1108448595728308247",
+  "title": "Hairstyles for thin hair in the sun: a hat first, then your part",
+  "description": "Hairstyles for thin hair leave more scalp in the sun. A Skin Cancer Foundation dermatologist says a hat is probably the best scalp protection, and sunscreen goes on dry hair wherever it parts and all around the hairline. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/sun-protection-hair-scalp?utm_source=pinterest&utm_medium=social&utm_campaign=hairstyles&utm_content=U03",
+  "alt_text": "Checklist for thin hair in the sun: a hat is probably the best scalp protection, sunscreen on dry hair wherever it parts, and all around the hairline.",
+  "field": "butter",
+  "status": "ready"
+ },
+ {
+  "order": 126,
+  "id": "U06",
+  "image": "aftergrow_pin_U06_flakes-wrong-conditioner-or-scalp-oil_v1.png",
+  "board": "Dry scalp care",
+  "board_id": "1108448595728308246",
+  "title": "Dry scalp flakes? The wrong conditioner or scalp oil can cause them",
+  "description": "Dry scalp flakes? The AAD says flakes can come from not shampooing often enough or from the wrong conditioner, oil or scalp moisturizer for your hair type. Wash based on how oily your hair gets. Flakes not going away? See a dermatologist. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/why-scalp-care-matters?utm_source=pinterest&utm_medium=social&utm_campaign=dry-scalp&utm_content=U06",
+  "alt_text": "Card: the wrong conditioner, oil or scalp moisturizer for your hair type can cause flakes, and so can not shampooing often enough.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 127,
   "id": "B01",
   "image": "aftergrow_pin_B01_postpartum-shedding-peaks-around-month-4_v1.png",
   "board": "Haircuts for thin hair",
@@ -1891,7 +1917,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 126,
+  "order": 128,
+  "id": "U02",
+  "image": "aftergrow_pin_U02_why-scalp-hair-gets-long-brows-dont_v1.png",
+  "board": "Hairstyles for thin hair",
+  "board_id": "1108448595728308247",
+  "title": "Hairstyles for long thin hair: why each hair stops at a certain length",
+  "description": "Hairstyles for long, thin hair: length depends on the growth phase. DermNet says scalp hair grows for up to 6 years or longer, while eyebrows and lashes grow for around one month. Then each hair falls out and a new one grows in (MedlinePlus). Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/how-fast-does-hair-grow?utm_source=pinterest&utm_medium=social&utm_campaign=hairstyles&utm_content=U02",
+  "alt_text": "Big number card: a scalp hair can grow for up to 6 years or longer; brows and lashes grow for around one month; then the hair falls out and a new one grows.",
+  "field": "porcelain",
+  "status": "ready"
+ },
+ {
+  "order": 129,
+  "id": "U05",
+  "image": "aftergrow_pin_U05_fragrance-free-scalp-serum-6-things_v1.png",
+  "board": "Aftergrow Scalp Serum",
+  "board_id": "1108448595728308248",
+  "title": "Fragrance-free scalp serum: what’s on Aftergrow’s ingredient list",
+  "description": "Fragrance-free scalp serum, explained: Aftergrow is water-based, with five peptides that condition the scalp and six plant extracts, including rosemary and eucalyptus. No added fragrance, parabens, sulfates or silicones. Contains soy and wheat. See every ingredient.",
+  "link": "https://getaftergrow.com/pages/ingredients?utm_source=pinterest&utm_medium=social&utm_campaign=product&utm_content=U05",
+  "alt_text": "Grid of four boxes: five peptides, six plant extracts, water-based, no added fragrance; free from parabens, sulfates and silicones; contains soy and wheat.",
+  "field": "butter",
+  "status": "ready"
+ },
+ {
+  "order": 130,
   "id": "B04",
   "image": "aftergrow_pin_B04_5-gentle-habits-postpartum-hair_v1.png",
   "board": "Haircuts for thin hair",
@@ -1913,7 +1965,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 127,
+  "order": 131,
+  "id": "U04",
+  "image": "aftergrow_pin_U04_comb-straight-hair-once-partly-dry_v1.png",
+  "board": "Hairstyles for thin hair",
+  "board_id": "1108448595728308247",
+  "title": "Hairstyles for thin hair start at the comb: let straight hair dry partway",
+  "description": "Hairstyles for thin hair start with how you comb. The AAD says let straight hair dry partway before a wide-tooth comb, and start at the ends. Thick, curly hair is different: comb it in the shower before you rinse out conditioner. Read the simple routine.",
+  "link": "https://getaftergrow.com/blogs/journal/simple-hair-care-routine?utm_source=pinterest&utm_medium=social&utm_campaign=hairstyles&utm_content=U04",
+  "alt_text": "Swap list: brushing straight hair wet becomes letting it dry partway first; any brush becomes a wide-tooth comb; starting at the roots becomes starting at the ends.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 132,
+  "id": "U08",
+  "image": "aftergrow_pin_U08_dry-scalp-check-your-products_v1.png",
+  "board": "Dry scalp care",
+  "board_id": "1108448595728308246",
+  "title": "Dry scalp care: some hair products strip your scalp’s oils. 3 checks",
+  "description": "Dry scalp care starts with your shelf. The AAD says some hair products dry and irritate the scalp by stripping its oils. Choose fragrance-free and read the ingredient list (FDA), and keep leave-in conditioner on your hair only. Read the dry scalp guide.",
+  "link": "https://getaftergrow.com/blogs/journal/scalp-serum-for-dry-scalp?utm_source=pinterest&utm_medium=social&utm_campaign=dry-scalp&utm_content=U08",
+  "alt_text": "Checklist for a dry scalp: some hair products strip the scalp’s oils, choose fragrance-free, read the ingredient list; leave-in conditioner goes on hair only.",
+  "field": "porcelain",
+  "status": "ready"
+ },
+ {
+  "order": 133,
   "id": "B02",
   "image": "aftergrow_pin_B02_postpartum-shedding-normal-or-not_v1.png",
   "board": "Haircuts for thin hair",
@@ -1927,7 +2005,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 128,
+  "order": 134,
+  "id": "U09",
+  "image": "aftergrow_pin_U09_scalp-serum-wet-or-dry-hair_v1.png",
+  "board": "Head spa at home",
+  "board_id": "1108448595728308243",
+  "title": "Head spa at home: scalp serum on wet or dry hair? Check the label",
+  "description": "Head spa at home with a scalp serum? Wet, damp or dry depends on the product, so your label comes first. Aftergrow goes on a clean, dry scalp: a few drops along the part, massage for 1 to 2 minutes, leave it in. Read how to use a scalp serum.",
+  "link": "https://getaftergrow.com/blogs/journal/how-to-use-a-scalp-serum?utm_source=pinterest&utm_medium=social&utm_campaign=scalp-care&utm_content=U09",
+  "alt_text": "Split card: your product’s label says wet, damp or dry; Aftergrow goes on a clean, dry scalp, a few drops at a time.",
+  "field": "porcelain",
+  "status": "ready"
+ },
+ {
+  "order": 135,
+  "id": "U10",
+  "image": "aftergrow_pin_U10_biotin-before-a-blood-test_v1.png",
+  "board": "Hair care ingredients",
+  "board_id": "1108448595728308245",
+  "title": "Biotin for hair and blood tests: what to tell whoever orders the test",
+  "description": "Biotin for hair? The FDA says taking more than the recommended daily intake can cause falsely high or low blood test results. Check your label for biotin (vitamin B7) and tell whoever orders your test (MedlinePlus). Read more before you start.",
+  "link": "https://getaftergrow.com/blogs/journal/scalp-serum-or-hair-supplement?utm_source=pinterest&utm_medium=social&utm_campaign=supplements&utm_content=U10",
+  "alt_text": "Checklist: check your label for biotin (vitamin B7); above the daily intake it can cause false blood test results; tell whoever orders the test.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 136,
   "id": "B07",
   "image": "aftergrow_pin_B07_postpartum-hair-photo-habit-week-0-6-12_v1.png",
   "board": "Haircuts for thin hair",
@@ -1939,5 +2043,18 @@
   "field": "butter",
   "status": "held",
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
+ },
+ {
+  "order": 137,
+  "id": "U01",
+  "image": "aftergrow_pin_U01_shaving-hair-grow-back-thicker-myth_v1.png",
+  "board": "Haircuts for thin hair",
+  "board_id": "1108448595728308242",
+  "title": "Haircuts for thin hair: does shaving make hair grow back thicker?",
+  "description": "Haircuts for thin hair come with myths. Cleveland Clinic says shaving doesn’t affect how quickly hair grows back. It can look thicker or darker at first, because you see the thicker bases of the hairs, then it returns to its original texture. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/how-fast-does-hair-grow?utm_source=pinterest&utm_medium=social&utm_campaign=haircuts&utm_content=U01",
+  "alt_text": "Split card: the myth that shaved hair grows back faster or thicker, and the fact that shaving doesn’t change how fast it grows back; it can look thicker at first.",
+  "field": "white",
+  "status": "ready"
  }
 ]
