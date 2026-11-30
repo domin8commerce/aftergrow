@@ -705,6 +705,132 @@
    "uuid": "-4505997073245453400",
    "logged": "2026-11-09T14:03",
    "error": "Metricool: You have reached your Metricool account limit. (seen 2026-11-23; not re-sent, waiting on George)"
+  },
+  {
+   "id": "AG37",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-01T09:52",
+   "metricool_id": "447794525",
+   "uuid": "501165558528034981",
+   "logged": "2026-11-30T09:02"
+  },
+  {
+   "id": "AG37",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-01T19:17",
+   "metricool_id": "447794826",
+   "uuid": "798439528327039190",
+   "logged": "2026-11-30T09:02"
+  },
+  {
+   "id": "AG42",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-02T11:52",
+   "metricool_id": "447795292",
+   "uuid": "9042590384798322036",
+   "logged": "2026-11-30T09:03"
+  },
+  {
+   "id": "AG42",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-02T19:17",
+   "metricool_id": "447795317",
+   "uuid": "-5341168092287971938",
+   "logged": "2026-11-30T09:03"
+  },
+  {
+   "id": "AG39",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-03T09:52",
+   "metricool_id": "447796054",
+   "uuid": "-360825034820139319",
+   "logged": "2026-11-30T09:03"
+  },
+  {
+   "id": "AG39",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-03T19:17",
+   "metricool_id": "447796104",
+   "uuid": "4667260208330523771",
+   "logged": "2026-11-30T09:03"
+  },
+  {
+   "id": "AG41",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-04T09:52",
+   "metricool_id": "447796612",
+   "uuid": "415092358317556622",
+   "logged": "2026-11-30T09:03"
+  },
+  {
+   "id": "AG41",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-04T19:17",
+   "metricool_id": "447796645",
+   "uuid": "-6842922719983484618",
+   "logged": "2026-11-30T09:03"
+  },
+  {
+   "id": "AG38",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-05T09:52",
+   "metricool_id": "447797131",
+   "uuid": "-2028834926403826426",
+   "logged": "2026-11-30T09:04"
+  },
+  {
+   "id": "AG38",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-05T19:17",
+   "metricool_id": "447797167",
+   "uuid": "2404843821349946393",
+   "logged": "2026-11-30T09:04"
+  },
+  {
+   "id": "AG40",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-06T17:52",
+   "metricool_id": "447797612",
+   "uuid": "6266544735170349550",
+   "logged": "2026-11-30T09:04"
+  },
+  {
+   "id": "AG40",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-06T19:17",
+   "metricool_id": "447797650",
+   "uuid": "-4873198392336497144",
+   "logged": "2026-11-30T09:04"
+  },
+  {
+   "id": "AG43",
+   "network": "facebook",
+   "kind": "reel",
+   "at": "2026-12-07T09:52",
+   "metricool_id": "447798114",
+   "uuid": "5832484484990193087",
+   "logged": "2026-11-30T09:04"
+  },
+  {
+   "id": "AG43",
+   "network": "instagram",
+   "kind": "reel",
+   "at": "2026-12-07T19:17",
+   "metricool_id": "447798151",
+   "uuid": "8035428629242332541",
+   "logged": "2026-11-30T09:04"
   }
  ]
 }
