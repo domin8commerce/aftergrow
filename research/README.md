@@ -35,3 +35,10 @@ Same audience filter (US, female, 35-44 to 55-64, normalized, demographics on), 
 - We can't name a cut on a pin until a page states it, so this is more weight behind `best-haircuts-for-thin-hair`.
 - "Hairstyles for thin hair" is still the biggest thin-hair phrase and peaks in November.
 - "Gray hair color ideas" skews old (67% aged 35 to 64), and winter hair color is up 90 to 100% month over month. Our color-treated-hair-care page can serve gentle-color angles, but we can't make shade or style claims.
+
+## Dec 3, 2026 pull (`pinterest-trends-2026-12-03.csv`)
+Same audience filter. Four queries: D1 hair `monthly` and D2 hair `growing` (include_keywords: thin hair, thinning hair, fine hair, hair over 50, hair routine), D3 scalp `monthly` and D4 scalp `growing` (dry scalp, itchy scalp, head spa, scalp massage, rosemary, scalp). D4 returned no rows; D2 returned one. Off-topic rosemary rows (recipes, paint colors, a fictional character) and scalp-braid variants were dropped from the file. Shares are computed from the age distribution, as in November.
+- Rising cut phrases with our buyer: "best haircut for thin fine hair" +3,500% YoY and +40% MoM (56% aged 35 to 64), "short bob thin fine hair" +300% (66%), "layered bob thin hair" +200% (61%), "pixie cuts for thin hair" +700%. Still no page that names a cut.
+- "Updos for fine thin hair" +200% (62%), "thin hair fringe" +70% YoY, +30% MoM (61%, peak November).
+- "Hairstyles for thin hair" is past its peak (-20% MoM); "hairstyles for thin hair fine over 50" +100% MoM.
+- Scalp: "itchy scalp" +100% YoY (56%), "head spa" +50%, "rosemary water for hair" +300% (43%), "dry scalp treatment diy" 58% aged 35 to 64, all peaking January to February.

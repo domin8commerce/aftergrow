@@ -2013,6 +2013,32 @@
  },
  {
   "order": 134,
+  "id": "V02",
+  "image": "aftergrow_pin_V02_which-hair-the-sun-hits-harder_v1.png",
+  "board": "Hairstyles for thin hair",
+  "board_id": "1108448595728308247",
+  "title": "Hairstyles for fine thin hair: which hair the sun hits harder",
+  "description": "Hairstyles for fine, thin hair need sun cover too. Cleveland Clinic says fine and tightly coiled hair are hit harder, and so is dyed or bleached hair. The AAD adds light, blond and gray hair. UV can leave hair dry, brittle and frizzy. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/sun-protection-hair-scalp?utm_source=pinterest&utm_medium=social&utm_campaign=hairstyles&utm_content=V02",
+  "alt_text": "List card: the sun hits fine and tightly coiled hair harder, plus light, blond and gray hair and dyed or bleached hair; UV can leave hair dry, brittle and frizzy.",
+  "field": "porcelain",
+  "status": "ready"
+ },
+ {
+  "order": 135,
+  "id": "V03",
+  "image": "aftergrow_pin_V03_greasy-roots-after-new-leave-on-product_v1.png",
+  "board": "Head spa at home",
+  "board_id": "1108448595728308243",
+  "title": "Greasy roots after a new leave-on product? 4 things to check",
+  "description": "Greasy roots after a new leave-on product? Cleveland Clinic says serums and styling products can build up. Check the amount, keep a scalp serum off the lengths, follow the label for a wet or dry scalp, and count what’s already on your hair. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/why-is-my-hair-greasy?utm_source=pinterest&utm_medium=social&utm_campaign=scalp-care&utm_content=V03",
+  "alt_text": "Grid of four checks for greasier roots: the amount on the label, a scalp serum stays off the lengths, wet or dry as the label says, and the products already on your hair.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 136,
   "id": "B01",
   "image": "aftergrow_pin_B01_postpartum-shedding-peaks-around-month-4_v1.png",
   "board": "Haircuts for thin hair",
@@ -2026,7 +2052,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 135,
+  "order": 137,
+  "id": "V06",
+  "image": "aftergrow_pin_V06_colored-hair-pool-rules_v1.png",
+  "board": "Fine thin hair over 50",
+  "board_id": "1108448595728308244",
+  "title": "Fine thin hair over 50 and colored? 3 AAD pool rules for any colored hair",
+  "description": "Fine thin hair over 50 and colored? These AAD tips are for any colored hair, at any age and with any hair type: wear a swim cap, rinse your hair right after swimming, then wash with a swimmers’ shampoo and follow with a deep conditioner. Read the color care guide.",
+  "link": "https://getaftergrow.com/blogs/journal/color-treated-hair-care?utm_source=pinterest&utm_medium=social&utm_campaign=over-50&utm_content=V06",
+  "alt_text": "List of three pool rules for colored hair: wear a swim cap, rinse your hair right after you swim, then a swimmers’ shampoo and a deep conditioner.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 138,
+  "id": "V04",
+  "image": "aftergrow_pin_V04_leave-in-conditioner-on-scalp-buildup_v1.png",
+  "board": "Head spa at home",
+  "board_id": "1108448595728308243",
+  "title": "Head spa at home: leave-in conditioner on your scalp can cause buildup",
+  "description": "Head spa at home starts with where products go. The AAD says leave-in conditioner on the scalp can cause build-up, so put it on your hair only and use the smallest amount that does the job. Shampoo goes on the scalp. Read how to clean your scalp.",
+  "link": "https://getaftergrow.com/blogs/journal/how-to-clean-your-scalp?utm_source=pinterest&utm_medium=social&utm_campaign=scalp-care&utm_content=V04",
+  "alt_text": "Card: leave-in conditioner on the scalp can cause build-up; it goes on your hair only, in the smallest amount that does the job.",
+  "field": "espresso",
+  "status": "ready"
+ },
+ {
+  "order": 139,
   "id": "B04",
   "image": "aftergrow_pin_B04_5-gentle-habits-postpartum-hair_v1.png",
   "board": "Haircuts for thin hair",
@@ -2048,7 +2100,20 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 136,
+  "order": 140,
+  "id": "V05",
+  "image": "aftergrow_pin_V05_stress-shed-while-it-passes_v1.png",
+  "board": "Thinning hair",
+  "board_id": "1108448595728308241",
+  "title": "Hair shedding after stress? 3 gentle things to do while it passes",
+  "description": "Hair shedding after a hard time? The British Association of Dermatologists advises avoiding harsh brushing, limiting heated tools and skipping bleaching or relaxing. Fibre powders or sprays give the look of greater thickness. Lasts past six months? See your doctor.",
+  "link": "https://getaftergrow.com/blogs/journal/stress-and-hair-shedding?utm_source=pinterest&utm_medium=social&utm_campaign=thinning&utm_content=V05",
+  "alt_text": "Checklist for a shed after stress: skip harsh brushing or combing, limit heated tools and skip bleach and relaxers, fiber powder or spray can make hair look thicker.",
+  "field": "butter",
+  "status": "ready"
+ },
+ {
+  "order": 141,
   "id": "B02",
   "image": "aftergrow_pin_B02_postpartum-shedding-normal-or-not_v1.png",
   "board": "Haircuts for thin hair",
@@ -2062,7 +2127,7 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 137,
+  "order": 142,
   "id": "B07",
   "image": "aftergrow_pin_B07_postpartum-hair-photo-habit-week-0-6-12_v1.png",
   "board": "Haircuts for thin hair",
@@ -2074,5 +2139,18 @@
   "field": "butter",
   "status": "held",
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
+ },
+ {
+  "order": 143,
+  "id": "V01",
+  "image": "aftergrow_pin_V01_how-fast-does-hair-grow-3-sources_v1.png",
+  "board": "Haircuts for thin hair",
+  "board_id": "1108448595728308242",
+  "title": "Haircuts for thin hair: how fast does hair grow back after a cut?",
+  "description": "Haircuts for thin hair, timed right: MedlinePlus says healthy hair grows about half an inch a month, DermNet says about 1 cm, and Cleveland Clinic gives half an inch to one inch. It says the speed depends on the person. Read how fast hair grows.",
+  "link": "https://getaftergrow.com/blogs/journal/how-fast-does-hair-grow?utm_source=pinterest&utm_medium=social&utm_campaign=haircuts&utm_content=V01",
+  "alt_text": "Big number card: hair grows about half an inch a month (MedlinePlus); Cleveland Clinic says half an inch to one inch, and the speed depends on the person.",
+  "field": "butter",
+  "status": "ready"
  }
 ]
