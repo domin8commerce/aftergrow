@@ -2022,7 +2022,9 @@
   "link": "https://getaftergrow.com/blogs/journal/sun-protection-hair-scalp?utm_source=pinterest&utm_medium=social&utm_campaign=hairstyles&utm_content=V02",
   "alt_text": "List card: the sun hits fine and tightly coiled hair harder, plus light, blond and gray hair and dyed or bleached hair; UV can leave hair dry, brittle and frizzy.",
   "field": "porcelain",
-  "status": "ready"
+  "status": "scheduled",
+  "post_id": "6b1181f5MKIKpE4YOCwfU",
+  "send_at_utc": "2026-12-06T18:35:00Z"
  },
  {
   "order": 135,
@@ -2035,7 +2037,9 @@
   "link": "https://getaftergrow.com/blogs/journal/why-is-my-hair-greasy?utm_source=pinterest&utm_medium=social&utm_campaign=scalp-care&utm_content=V03",
   "alt_text": "Grid of four checks for greasier roots: the amount on the label, a scalp serum stays off the lengths, wet or dry as the label says, and the products already on your hair.",
   "field": "white",
-  "status": "ready"
+  "status": "scheduled",
+  "post_id": "6b1182006A796jTdehSX4",
+  "send_at_utc": "2026-12-06T23:25:00Z"
  },
  {
   "order": 136,
@@ -2062,7 +2066,9 @@
   "link": "https://getaftergrow.com/blogs/journal/color-treated-hair-care?utm_source=pinterest&utm_medium=social&utm_campaign=over-50&utm_content=V06",
   "alt_text": "List of three pool rules for colored hair: wear a swim cap, rinse your hair right after you swim, then a swimmers’ shampoo and a deep conditioner.",
   "field": "white",
-  "status": "ready"
+  "status": "scheduled",
+  "post_id": "6b11820bGiOFOgBeYE8AQ",
+  "send_at_utc": "2026-12-07T02:46:00Z"
  },
  {
   "order": 138,
@@ -2075,7 +2081,9 @@
   "link": "https://getaftergrow.com/blogs/journal/how-to-clean-your-scalp?utm_source=pinterest&utm_medium=social&utm_campaign=scalp-care&utm_content=V04",
   "alt_text": "Card: leave-in conditioner on the scalp can cause build-up; it goes on your hair only, in the smallest amount that does the job.",
   "field": "espresso",
-  "status": "ready"
+  "status": "scheduled",
+  "post_id": "6b118218dMEjMWBN87Eeb",
+  "send_at_utc": "2026-12-07T19:46:00Z"
  },
  {
   "order": 139,
@@ -2110,7 +2118,9 @@
   "link": "https://getaftergrow.com/blogs/journal/stress-and-hair-shedding?utm_source=pinterest&utm_medium=social&utm_campaign=thinning&utm_content=V05",
   "alt_text": "Checklist for a shed after stress: skip harsh brushing or combing, limit heated tools and skip bleach and relaxers, fiber powder or spray can make hair look thicker.",
   "field": "butter",
-  "status": "ready"
+  "status": "scheduled",
+  "post_id": "6b118223rVn1gdnF-pglw",
+  "send_at_utc": "2026-12-07T22:21:00Z"
  },
  {
   "order": 141,
@@ -2151,6 +2161,8 @@
   "link": "https://getaftergrow.com/blogs/journal/how-fast-does-hair-grow?utm_source=pinterest&utm_medium=social&utm_campaign=haircuts&utm_content=V01",
   "alt_text": "Big number card: hair grows about half an inch a month (MedlinePlus); Cleveland Clinic says half an inch to one inch, and the speed depends on the person.",
   "field": "butter",
-  "status": "ready"
+  "status": "scheduled",
+  "post_id": "6b1182309hqde3Uz0UJa6",
+  "send_at_utc": "2026-12-08T03:53:00Z"
  }
 ]
