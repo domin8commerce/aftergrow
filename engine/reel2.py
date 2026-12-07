@@ -576,7 +576,9 @@ def validate(only=None):
         for h in tags:
             if not re.fullmatch(r"[a-z0-9]+", h): problems.append(f"{rid}: hashtag '{h}'")
         link = f"https://getaftergrow.com{r['page']}"
-        for name, text in (("ig", ig_text(r)), ("fb", r["fb"]), ("fb_comment", r["fb_comment"].format(link=link))):
+        # The comment's words are checked without the URL: a live page's slug (color-treated-hair-care,
+        # types-of-scalp-treatments) is the website's, not our copy, and LIVE_PAGES already vets the page.
+        for name, text in (("ig", ig_text(r)), ("fb", r["fb"]), ("fb_comment", r["fb_comment"].format(link=""))):
             for h in banned_hits(text) + style_hits(text, "description"):
                 problems.append(f"{rid} {name}: {h}")
         if "{link}" not in r["fb_comment"]: problems.append(f"{rid}: fb_comment has no {{link}}")
