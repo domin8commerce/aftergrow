@@ -2223,6 +2223,32 @@
  },
  {
   "order": 148,
+  "id": "X01",
+  "image": "aftergrow_pin_X01_dry-shampoo-itchy-scalp-rash_v1.png",
+  "board": "Dry scalp care",
+  "board_id": "1108448595728308246",
+  "title": "Itchy scalp and dry shampoo: why you still need water washes",
+  "description": "Itchy scalp on dry shampoo days? The AAD says dry shampoo absorbs oil but doesn’t clean hair, so wash with shampoo and water after one or two uses. Using only dry shampoo could lead to seborrheic dermatitis, an itchy, scaly rash. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/oily-scalp-dry-hair?utm_source=pinterest&utm_medium=social&utm_campaign=dry-scalp&utm_content=X01",
+  "alt_text": "Card on dry shampoo and an itchy scalp: it absorbs oil but doesn’t clean hair, wash after one or two uses, only dry shampoo could lead to an itchy, scaly rash.",
+  "field": "espresso",
+  "status": "ready"
+ },
+ {
+  "order": 149,
+  "id": "X02",
+  "image": "aftergrow_pin_X02_hair-over-50-drier-curly-coarse_v1.png",
+  "board": "Fine thin hair over 50",
+  "board_id": "1108448595728308244",
+  "title": "Hair over 50 and curly or coarse getting drier? 3 changes",
+  "description": "Hair over 50 feeling drier? Cleveland Clinic says oil production typically drops with age, especially after menopause, and curly or coarse hair tends to be drier. The AAD says condition the whole length after every wash and comb thick, curly hair in the shower. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/why-is-my-hair-so-dry?utm_source=pinterest&utm_medium=social&utm_campaign=over-50&utm_content=X02",
+  "alt_text": "Checklist for curly or coarse hair that feels drier than it used to: condition the whole length after every wash, comb thick curls in the shower in conditioner, it may need washing less often now.",
+  "field": "butter",
+  "status": "ready"
+ },
+ {
+  "order": 150,
   "id": "B01",
   "image": "aftergrow_pin_B01_postpartum-shedding-peaks-around-month-4_v1.png",
   "board": "Haircuts for thin hair",
@@ -2236,7 +2262,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 149,
+  "order": 151,
+  "id": "X03",
+  "image": "aftergrow_pin_X03_shampoo-just-your-roots_v1.png",
+  "board": "Head spa at home",
+  "board_id": "1108448595728308243",
+  "title": "Head spa at home: dry ends? Shampoo just your roots",
+  "description": "Head spa at home with oily roots and dry ends? Cleveland Clinic says shampooing just your roots cleans your scalp and removes excess oil, and keeps your ends from getting too dry and breaking. The AAD says let the rinse flow through the lengths. Read the routine.",
+  "link": "https://getaftergrow.com/blogs/journal/oily-scalp-dry-hair?utm_source=pinterest&utm_medium=social&utm_campaign=scalp-care&utm_content=X03",
+  "alt_text": "Swap list for oily roots and dry ends: shampoo just the roots, let the rinse carry it through the lengths, conditioner on the ends instead of the scalp.",
+  "field": "porcelain",
+  "status": "ready"
+ },
+ {
+  "order": 152,
+  "id": "X04",
+  "image": "aftergrow_pin_X04_what-silicones-do-on-hair_v1.png",
+  "board": "Hair care ingredients",
+  "board_id": "1108448595728308245",
+  "title": "Silicones in hair products: what the thin film on each strand does",
+  "description": "Silicones in hair products form a thin film around each strand, says a 2025 dermatology review. It cuts friction when you comb and style, helps hair hold moisture, adds shine and helps control frizz. Some, such as dimethicone, can build up, so clarify now and then. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/why-is-my-hair-so-dry?utm_source=pinterest&utm_medium=social&utm_campaign=ingredients&utm_content=X04",
+  "alt_text": "List of what silicones do on hair: a thin film around each strand, less friction when you comb and style, shine and a barrier against humidity; some build up, so clarify now and then.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 153,
   "id": "B04",
   "image": "aftergrow_pin_B04_5-gentle-habits-postpartum-hair_v1.png",
   "board": "Haircuts for thin hair",
@@ -2258,7 +2310,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 150,
+  "order": 154,
+  "id": "X05",
+  "image": "aftergrow_pin_X05_breakage-near-part-color-touch-ups_v1.png",
+  "board": "Thinning hair",
+  "board_id": "1108448595728308241",
+  "title": "Thinning hair near your part, or breakage from color touch-ups?",
+  "description": "Thinning hair near your part may be breakage: short pieces with no white bulb at the root usually broke off. Damaged hair is fragile, says the AAD, so space color touch-ups (every 8 to 10 weeks or longer in winter) and have only one service. Read more.",
+  "link": "https://getaftergrow.com/blogs/journal/breakage-or-shedding?utm_source=pinterest&utm_medium=social&utm_campaign=thinning&utm_content=X05",
+  "alt_text": "Checklist for short pieces near the part: no white bulb and shorter points to breakage, space color touch-ups to 8 to 10 weeks or longer in winter, have only one service.",
+  "field": "espresso",
+  "status": "ready"
+ },
+ {
+  "order": 155,
+  "id": "X06",
+  "image": "aftergrow_pin_X06_switch-to-fragrance-free-one-swap-at-a-time_v1.png",
+  "board": "Hair care ingredients",
+  "board_id": "1108448595728308245",
+  "title": "Fragrance-free hair care: how to switch your routine one swap at a time",
+  "description": "Fragrance-free hair care, one swap at a time. List each product and whether Fragrance, Parfum or Perfume is on its label. Use up what doesn’t bother you, change one product at a time and note the date you start each. Stop anything that gives a rash or burn (FDA).",
+  "link": "https://getaftergrow.com/blogs/journal/fragrance-free-hair-routine?utm_source=pinterest&utm_medium=social&utm_campaign=ingredients&utm_content=X06",
+  "alt_text": "Checklist for switching to fragrance-free: list what you use now and check each label, use up what doesn’t bother you then swap, write down the date you start each one.",
+  "field": "white",
+  "status": "ready"
+ },
+ {
+  "order": 156,
   "id": "B02",
   "image": "aftergrow_pin_B02_postpartum-shedding-normal-or-not_v1.png",
   "board": "Haircuts for thin hair",
@@ -2272,7 +2350,33 @@
   "hold_reason": "Pinterest's own search data: postpartum hair searchers are 67-70% aged 25 to 34, outside the buyer (research/pinterest-trends-2026-10-23.csv). Held until George decides the postpartum board."
  },
  {
-  "order": 151,
+  "order": 157,
+  "id": "X07",
+  "image": "aftergrow_pin_X07_scalp-serum-skin-test-behind-the-ear_v1.png",
+  "board": "Aftergrow Scalp Serum",
+  "board_id": "1108448595728308248",
+  "title": "Scalp serum skin test: behind the ear, 24 hours, before you start",
+  "description": "Starting a scalp serum with sensitive skin? Test it first. If a label gives its own skin test, follow it. For Aftergrow, put a few drops behind your ear and wait 24 hours, and stop use if irritation occurs. Read how to use a scalp serum.",
+  "link": "https://getaftergrow.com/blogs/journal/how-to-use-a-scalp-serum?utm_source=pinterest&utm_medium=social&utm_campaign=product&utm_content=X07",
+  "alt_text": "Checklist before starting a scalp serum: follow the label’s own skin test, for Aftergrow a few drops behind the ear and wait 24 hours, stop use if irritation occurs.",
+  "field": "porcelain",
+  "status": "ready"
+ },
+ {
+  "order": 158,
+  "id": "X08",
+  "image": "aftergrow_pin_X08_rash-on-side-of-face-shampoo_v1.png",
+  "board": "Hair care ingredients",
+  "board_id": "1108448595728308245",
+  "title": "Shampoo rash? Why a rash on the side of your face is a clue",
+  "description": "The AAD says where a rash appears is often the biggest clue, and a rash on the side of your face can be a reaction to shampoo or conditioner. Keep them from running down your face when you rinse. An itchy rash that won’t go or keeps coming back? See a dermatologist.",
+  "link": "https://getaftergrow.com/blogs/journal/fragrance-free-hair-routine?utm_source=pinterest&utm_medium=social&utm_campaign=ingredients&utm_content=X08",
+  "alt_text": "Card on a rash on the side of the face: where a rash shows up is often the biggest clue, shampoo or conditioner running down the face is a suspect, rinse so they don’t run down your face.",
+  "field": "butter",
+  "status": "ready"
+ },
+ {
+  "order": 159,
   "id": "B07",
   "image": "aftergrow_pin_B07_postpartum-hair-photo-habit-week-0-6-12_v1.png",
   "board": "Haircuts for thin hair",
