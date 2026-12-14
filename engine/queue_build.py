@@ -38,7 +38,9 @@ LIVE_PAGES = {HIW, GUIDE, ING_P, CHK_P, PDP} | {J + p for p in (
     "how-to-tame-flyaways", "why-has-my-hair-texture-changed",  # these two verified 2026-11-12 through the Shopify connector
     "sun-protection-hair-scalp", "why-scalp-care-matters", "how-many-hairs-a-day",  # these three verified 2026-11-19 through the Shopify connector
     "thin-hairline-styling", "stress-and-hair-shedding",  # these two verified 2026-11-23 through the Shopify connector
-    "how-fast-does-hair-grow", "seasonal-hair-shedding")}  # these two verified 2026-11-26 through the Shopify connector
+    "how-fast-does-hair-grow", "seasonal-hair-shedding",  # these two verified 2026-11-26 through the Shopify connector
+    "hyaluronic-acid-hair-serum", "niacinamide-for-scalp", "daily-scalp-routine-habit",
+    "hair-growth-cycle")}  # these four verified 2026-12-14 through the Shopify connector (published, sourced, no weight-loss content)
 
 # Pins kept out of the schedule until George decides. They stay validated and ready to release:
 # delete a line here and the pin goes back to "ready" on the next build. (2026-10-23)
