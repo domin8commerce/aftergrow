@@ -95,7 +95,7 @@ COPY = [
      "Thinking about a scalp serum with tea tree or peppermint? Read the list for Melaleuca Alternifolia (tea tree) leaf oil or Mentha Piperita (peppermint) oil. Reacted to fragrance before? Take more care. Burning or stinging means stop. Read the checklist.",
      L(TINGLE, "dry-scalp", "AA03"), "Label card: Melaleuca Alternifolia is tea tree leaf oil, Mentha Piperita is peppermint oil; if you have reacted to fragrance take more care; if it burns or stings, stop using it."),
     ("AA04", PINS[5]["slug"], THIN, "Hair shedding after covid: about 20% of people in studies, the AAD says",
-     "Hair shedding after covid is common: the AAD says about 20% of people in studies shed, and you don’t need severe covid. Pneumonia, scarlet fever and the flu can do the same, especially with a high fever. It eases on its own for most people. Read more.",
+     "Hair shedding after covid: the AAD says about 20% of people in studies shed, and you don’t need severe covid. Pneumonia, scarlet fever and the flu can do the same, especially with a high fever. It eases on its own for most people. Read more.",
      L(COVID, "thinning", "AA04"), "Big number card: about 20% of people in studies shed hair after covid, mild covid can still be followed by it, pneumonia, scarlet fever and flu can too, and it eases on its own for most."),
     ("AA05", PINS[6]["slug"], THIN, "Hair shedding months after being sick? Why it starts so late",
      "Hair shedding months after being sick? A high fever or a severe illness can push many growing hairs into their resting phase at once. They stay in place a few months, then new hairs push them out, DermNet explains. Read the timeline.",
