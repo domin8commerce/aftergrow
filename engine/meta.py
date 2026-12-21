@@ -5,7 +5,8 @@ carousel 7). One Reel a day on each network. Reel scripts live in engine/reels_*
 Older carousels (engine/carousels_*.py) stay for the record; meta.py never plans a carousel any more.
 
 Usage (from the repo root):
-  python3 -I engine/meta.py plan [days]          the open slots in the next N days (default 14) and the Reel for each
+  python3 -I engine/meta.py plan [days]          the open slots in the next N days (default 14) and the Reel for each;
+                                                  HELD = that month's Metricool allowance (MONTH_CAP) is used
   python3 -I engine/meta.py payload <ID> <instagram|facebook> reel <YYYY-MM-DDTHH:MM>
                                                   prints the "info" JSON for Metricool's createScheduledPost
   python3 -I engine/meta.py date <YYYY-MM-DDTHH:MM>   the same time with New York's UTC offset, for the "date" field
@@ -37,6 +38,10 @@ KINDS = ("post", "reel")
 FB_TIMES = {0: "09:52", 1: "09:52", 2: "11:52", 3: "09:52", 4: "09:52", 5: "09:52", 6: "17:52"}
 IG_TIME = "19:17"
 SLOTS = {d: [("facebook", "reel", FB_TIMES[d]), ("instagram", "reel", IG_TIME)] for d in range(7)}
+# Metricool publishes about 20 posts a calendar month on this account (Oct: 21, Nov: 20, then "You have reached your
+# Metricool account limit"; Dec: 20 by Dec 10). plan() leaves a slot HELD once a month has this many posts logged
+# (failed posts don't count), so nothing is scheduled that Metricool would refuse. Change it if George changes the plan.
+MONTH_CAP = 20
 
 # Instrumentals from Instagram's music library for business accounts, found through Metricool's audio search
 # (Oct 11 and 12, 2026). A Reel script can pin one with audio="<id>"; otherwise Reels rotate through these.
@@ -122,6 +127,10 @@ def plan(days=14, now=None):
     done = {(p["id"], p["network"]) for p in log["posts"] if p["kind"] == "reel"}
     taken = {(p["network"], p["at"][:10]) for p in log["posts"]}
     queue = [r["id"] for r in R2.load() if reel_ready(r["id"])]
+    per_month = {}
+    for p in log["posts"]:
+        if not p.get("error"):
+            per_month[p["at"][:7]] = per_month.get(p["at"][:7], 0) + 1
     out = []
     for d in range(days + 1):
         day = (now + dt.timedelta(days=d)).date()
@@ -129,10 +138,14 @@ def plan(days=14, now=None):
             at = f"{day.isoformat()}T{hhmm}"
             if at <= now.strftime("%Y-%m-%dT%H:%M") or (network, day.isoformat()) in taken:
                 continue
+            if per_month.get(at[:7], 0) >= MONTH_CAP:
+                out.append((at, network, kind, "HELD"))
+                continue
             pick = next((cid for cid in queue if (cid, network) not in done), None)
             if pick:
                 done.add((pick, network))
                 taken.add((network, day.isoformat()))
+                per_month[at[:7]] = per_month.get(at[:7], 0) + 1
             out.append((at, network, kind, pick))
     return out
 
@@ -141,7 +154,10 @@ def main(a):
     cmd = a[0] if a else "status"
     if cmd == "plan":
         for at, network, kind, cid in sorted(plan(int(a[1]) if len(a) > 1 else 14)):
-            print(at, network.ljust(9), kind.ljust(4), cid or "EMPTY (write and render more Reels)")
+            if cid == "HELD":
+                print(at, network.ljust(9), kind.ljust(4), f"HELD (Metricool's monthly limit of {MONTH_CAP} posts is used)")
+            else:
+                print(at, network.ljust(9), kind.ljust(4), cid or "EMPTY (write and render more Reels)")
     elif cmd == "date":
         from zoneinfo import ZoneInfo
         print(dt.datetime.fromisoformat(a[1]).replace(tzinfo=ZoneInfo(TZ)).isoformat())
